@@ -19,3 +19,7 @@ Agent 会先用手头的资料和工具查证事实，再把可以独立决定�
 ```text
 请按 grill-me 的方式访谈我。我想把 GitHub Stars 整理成一个自己真会用的目录。请帮我想清楚该按什么方式查找项目，以及首版要收录哪些信息。
 ```
+
+**📚 参考来源**
+
+`grill-me` 参考了 Matt Pocock 的 `grilling` 技能，沿用按决策依赖分轮提问的方式。本仓库版本补充了两条访谈约定：每个建议都要说明理由，遇到含糊或不完整的回答时先澄清，再把对应决策记为已确定。[查看原版 grilling 技能](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md)
