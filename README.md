@@ -40,6 +40,6 @@ Agent 通过 `git status` 和 `git diff` 只读查看改动，按 Conventional C
 
 **📚 参考来源**
 
-最可能的参考是 `github/awesome-copilot` 的 `conventional-commit`。两份提示词的开头说明相同，XML 模板使用相同的五个字段，六个示例标题的文字和顺序也完全一致。直接引用路径尚未确认。[2025 年版提示词](https://github.com/github/awesome-copilot/blob/3ef71171515a0f9a826d4677fbecf6810642f54a/instructions/conventional-commit.prompt.md) · [现行 Skill](https://github.com/github/awesome-copilot/blob/main/skills/conventional-commit/SKILL.md)
+`conventional-commit-generator` 参考了 `github/awesome-copilot` 的 `conventional-commit`。[2025 年版提示词](https://github.com/github/awesome-copilot/blob/3ef71171515a0f9a826d4677fbecf6810642f54a/instructions/conventional-commit.prompt.md) · [现行 Skill](https://github.com/github/awesome-copilot/blob/main/skills/conventional-commit/SKILL.md)
 
 提交信息的格式依据是原文件明确引用的 [Conventional Commits 1.0.0 规范](https://www.conventionalcommits.org/en/v1.0.0/#specification)。
