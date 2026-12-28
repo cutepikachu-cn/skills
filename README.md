@@ -1,6 +1,6 @@
 # 🧰 Agent Skills 目录
 
-![技能总数 2](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%80%BB%E6%95%B0&message=2&color=386bb3) ![技能格式 SKILL.md](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%A0%BC%E5%BC%8F&message=SKILL.md&color=347a63)
+![技能总数 3](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%80%BB%E6%95%B0&message=3&color=386bb3) ![技能格式 SKILL.md](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%A0%BC%E5%BC%8F&message=SKILL.md&color=347a63)
 
 [cutepikachu-cn](https://github.com/cutepikachu-cn) 的个人 Skill 收藏，供各类 AI Agent 使用。如果你的 Agent 支持加载 Skill，可以按它的方式载入对应目录；也可以把 `SKILL.md` 和它引用的本地文件一起发给 Agent，再用条目中的示例开始对话。
 
@@ -43,3 +43,21 @@ Agent 通过 `git status` 和 `git diff` 只读查看改动，按 Conventional C
 `contentional-commit` 参考了 `github/awesome-copilot` 的 `conventional-commit`。[2025 年版提示词](https://github.com/github/awesome-copilot/blob/3ef71171515a0f9a826d4677fbecf6810642f54a/instructions/conventional-commit.prompt.md) · [现行 Skill](https://github.com/github/awesome-copilot/blob/main/skills/conventional-commit/SKILL.md)
 
 [本地编写规范](skills/contentional-commit/references/conventional-commits.md) 原文摘自 [Conventional Commits](https://www.conventionalcommits.org/en/)，包含概述、示例和完整的规范条款。
+
+### 🌿 [conventional-branch](skills/conventional-branch/SKILL.md) · 命名和创建 Git 分支
+
+Agent 根据改动用途选择分支前缀，检查分支名是否符合命名规则。例如，给登录页添加验证码可以用 `feature/add-login-captcha`。需要创建分支时，Agent 会识别并更新基准分支，再创建并切换到新分支。
+
+> 💡 **什么时候用到**
+>
+> 准备修复一个问题，想把工单号和修复内容写进分支名，并从最新的主分支开始开发。
+
+**💬 对话示例**
+
+```text
+请用 conventional-branch 为工单 #123 创建一个分支，用来修复登录页在手机上横向溢出的问题。
+```
+
+**📚 参考来源**
+
+`conventional-branch` 参考了 [Conventional Branch 1.1.0](https://conventionalbranch.org) 和[规范仓库](https://github.com/conventional-branch/conventional-branch)。本仓库版本仅保留按改动用途划分的前缀及其别名。
