@@ -2,7 +2,7 @@
 
 ![技能总数 2](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%80%BB%E6%95%B0&message=2&color=386bb3) ![技能格式 SKILL.md](https://img.shields.io/static/v1?label=%E6%8A%80%E8%83%BD%E6%A0%BC%E5%BC%8F&message=SKILL.md&color=347a63)
 
-[cutepikachu-cn](https://github.com/cutepikachu-cn) 的个人 Skill 收藏，供各类 AI Agent 使用。如果你的 Agent 支持加载 Skill，可以按它的方式载入对应目录；也可以直接把 `SKILL.md` 的内容发给 Agent，再用条目中的示例开始对话。
+[cutepikachu-cn](https://github.com/cutepikachu-cn) 的个人 Skill 收藏，供各类 AI Agent 使用。如果你的 Agent 支持加载 Skill，可以按它的方式载入对应目录；也可以把 `SKILL.md` 和它引用的本地文件一起发给 Agent，再用条目中的示例开始对话。
 
 ## 🧭 技能目录
 
@@ -24,7 +24,7 @@ Agent 会先用手头的资料和工具查证事实，再把可以独立决定�
 
 `grill-me` 参考了 Matt Pocock 的 `grilling` 技能，沿用按决策依赖分轮提问的方式。本仓库版本补充了两条访谈约定：每个建议都要说明理由，遇到含糊或不完整的回答时先澄清，再把对应决策记为已确定。[查看原版 grilling 技能](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md)
 
-### 📝 [conventional-commit-generator](skills/conventional-commit-generator/SKILL.md) · 起草 Git 提交信息
+### 📝 [contentional-commit](skills/contentional-commit/SKILL.md) · 起草 Git 提交信息
 
 Agent 通过 `git status` 和 `git diff` 只读查看改动，按 Conventional Commits 格式起草简体中文提交信息。工作区包含多个 Git 仓库时，每个有改动的仓库各给出一段可复制的提交信息，标明对应仓库，由你决定何时提交。
 
@@ -35,11 +35,11 @@ Agent 通过 `git status` 和 `git diff` 只读查看改动，按 Conventional C
 **💬 对话示例**
 
 ```text
-请用 conventional-commit-generator 查看当前工作区的改动，给每个有改动的仓库各写一条简体中文提交信息。
+请用 contentional-commit 查看当前工作区的改动，给每个有改动的仓库各写一条简体中文提交信息。
 ```
 
 **📚 参考来源**
 
-`conventional-commit-generator` 参考了 `github/awesome-copilot` 的 `conventional-commit`。[2025 年版提示词](https://github.com/github/awesome-copilot/blob/3ef71171515a0f9a826d4677fbecf6810642f54a/instructions/conventional-commit.prompt.md) · [现行 Skill](https://github.com/github/awesome-copilot/blob/main/skills/conventional-commit/SKILL.md)
+`contentional-commit` 参考了 `github/awesome-copilot` 的 `conventional-commit`。[2025 年版提示词](https://github.com/github/awesome-copilot/blob/3ef71171515a0f9a826d4677fbecf6810642f54a/instructions/conventional-commit.prompt.md) · [现行 Skill](https://github.com/github/awesome-copilot/blob/main/skills/conventional-commit/SKILL.md)
 
-提交信息的格式依据是原文件明确引用的 [Conventional Commits 1.0.0 规范](https://www.conventionalcommits.org/en/v1.0.0/#specification)。
+[本地编写规范](skills/contentional-commit/references/conventional-commits.md) 原文摘自 [Conventional Commits](https://www.conventionalcommits.org/en/)，包含概述、示例和完整的规范条款。
